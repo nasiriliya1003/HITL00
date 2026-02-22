@@ -1,0 +1,153 @@
+(ASDenv) niliya@Naseer:~/schoolProjects/nasfilter$ python run_experiment.py
+
+╔══════════════════════════════════════════════════════╗
+║          NasFilter Experiment Pipeline               ║
+║  Feedback-Induced Parameter Drift in HITL Systems    ║
+╚══════════════════════════════════════════════════════╝
+
+
+────────────────────────────────────────────────────────
+  Step 1 / 3 — Data Preparation
+────────────────────────────────────────────────────────
+[data_prep] Loaded 1000 rows, 10 columns
+[data_prep] Train: (700, 9), Test: (300, 9)
+[data_prep] Class balance (train) — Good: 70.57%
+[data_prep] Done. Artefacts saved to data/
+
+────────────────────────────────────────────────────────
+  Step 2 / 3 — Running Experiment (30 seeds × 5 cycles)
+────────────────────────────────────────────────────────
+[experiment] Loading data...
+[experiment] Running 30 seeds × 5 cycles...
+  seed 5/30
+  seed 10/30
+  seed 15/30
+  seed 20/30
+  seed 25/30
+  seed 30/30
+[experiment] Aggregating results...
+[experiment] Generating visualizations...
+[viz] Generating all figures...
+  saved: visualizations/01_performance_curves.png
+  saved: visualizations/02_parameter_drift.png
+  saved: visualizations/03_decision_boundary.png
+  saved: visualizations/04_filter_metrics.png
+  saved: visualizations/05_influence_distribution.png
+  saved: visualizations/06_final_comparison_bar.png
+  saved: visualizations/07_confusion_matrices.png
+  saved: visualizations/08_drift_bound.png
+[viz] All 8 figures saved to visualizations/
+
+========================================================================
+Condition                         Acc     F1    AUC    Drift
+========================================================================
+Baseline                        0.707  0.828  0.550   0.0000
+Unfiltered Borderline           0.707  0.828  0.590   0.3434
+Unfiltered Extreme              0.706  0.828  0.592   0.2736
+IF Borderline                   0.708  0.829  0.582   0.2921
+IF Extreme                      0.707  0.828  0.587   0.2354
+NasFilter Both                  0.709  0.829  0.593   0.4882
+========================================================================
+[experiment] Complete. See visualizations/ directory.
+
+  Experiment finished in 348.3s
+
+────────────────────────────────────────────────────────
+  Step 3 / 3 — Complete
+────────────────────────────────────────────────────────
+
+  ✓ Artefacts:
+    models/reference_model.pkl     — reference logistic regression
+    models/agg_results.pkl         — aggregated results (30 seeds)
+
+  ✓ Visualizations (visualizations/):
+    01_performance_curves.png      — F1/Acc/AUC across cycles
+    02_parameter_drift.png         — Cumulative L2 drift
+    03_decision_boundary.png       — 2-D PCA boundary (3-panel)
+    04_filter_metrics.png          — Precision / Recall / Throughput
+    05_influence_distribution.png  — Reference vs correction scores
+    06_final_comparison_bar.png    — Final-cycle bar chart with CI
+    07_confusion_matrices.png      — Confusion matrices
+    08_drift_bound.png             — Empirical vs theoretical bound
+
+  ✓ HITL Interface:
+    Run:  python app.py
+    Open: http://127.0.0.1:5000
+
+(ASDenv) niliya@Naseer:~/schoolProjects/nasfilter$ python run_experiment.py
+
+╔══════════════════════════════════════════════════════╗
+║          NasFilter Experiment Pipeline               ║
+║  Feedback-Induced Parameter Drift in HITL Systems    ║
+╚══════════════════════════════════════════════════════╝
+
+
+────────────────────────────────────────────────────────
+  Step 1 / 3 — Data Preparation
+────────────────────────────────────────────────────────
+[data_prep] Loaded 1000 rows, 10 columns
+[data_prep] Train: (700, 9), Test: (300, 9)
+[data_prep] Class balance (train) — Good: 70.57%
+[data_prep] Done. Artefacts saved to data/
+
+────────────────────────────────────────────────────────
+  Step 2 / 3 — Running Experiment (30 seeds × 5 cycles)
+────────────────────────────────────────────────────────
+[experiment] Loading data...
+[experiment] Running 30 seeds × 5 cycles...
+  seed 5/30
+  seed 10/30
+  seed 15/30
+  seed 20/30
+  seed 25/30
+  seed 30/30
+[experiment] Aggregating results...
+[experiment] Generating visualizations...
+[viz] Generating all figures...
+  saved: visualizations/01_performance_curves.png
+  saved: visualizations/02_parameter_drift.png
+  saved: visualizations/03_decision_boundary.png
+  saved: visualizations/04_filter_metrics.png
+  saved: visualizations/05_influence_distribution.png
+  saved: visualizations/06_final_comparison_bar.png
+  saved: visualizations/07_confusion_matrices.png
+  saved: visualizations/08_drift_bound.png
+[viz] All 8 figures saved to visualizations/
+
+========================================================================
+Condition                         Acc     F1    AUC    Drift
+========================================================================
+Baseline                        0.707  0.828  0.550   0.0000
+Unfiltered Borderline           0.707  0.828  0.590   0.3434
+Unfiltered Extreme              0.706  0.828  0.592   0.2736
+IF Borderline                   0.708  0.829  0.582   0.2921
+IF Extreme                      0.707  0.828  0.587   0.2354
+NasFilter Both                  0.709  0.829  0.593   0.4882
+========================================================================
+[experiment] Complete. See visualizations/ directory.
+
+  Experiment finished in 359.5s
+
+────────────────────────────────────────────────────────
+  Step 3 / 3 — Complete
+────────────────────────────────────────────────────────
+
+  ✓ Artefacts:
+    models/reference_model.pkl     — reference logistic regression
+    models/agg_results.pkl         — aggregated results (30 seeds)
+
+  ✓ Visualizations (visualizations/):
+    01_performance_curves.png      — F1/Acc/AUC across cycles
+    02_parameter_drift.png         — Cumulative L2 drift
+    03_decision_boundary.png       — 2-D PCA boundary (3-panel)
+    04_filter_metrics.png          — Precision / Recall / Throughput
+    05_influence_distribution.png  — Reference vs correction scores
+    06_final_comparison_bar.png    — Final-cycle bar chart with CI
+    07_confusion_matrices.png      — Confusion matrices
+    08_drift_bound.png             — Empirical vs theoretical bound
+
+  ✓ HITL Interface:
+    Run:  python app.py
+    Open: http://127.0.0.1:5000
+
+(ASDenv) niliya@Naseer:~/schoolProjects/nasfilter$ 

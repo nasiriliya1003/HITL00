@@ -1,0 +1,5 @@
+timestamp,model_prediction,hitl_correction,Age,Sex,Job,Housing,Saving accounts,Checking account,Credit amount,Duration,Purpose
+2026-02-22T14:09:45.867970,Good,Bad,35,male,1,own,little,little,3000,24,car
+2026-02-22T14:10:12.595358,Good,Bad,35,male,1,free,moderate,rich,3000,24,car
+2026-02-22T14:18:07.406759,Good,Bad,90,female,3,own,little,moderate,3000,61,radio/TV
+2026-02-22T14:19:09.392666,Good,Good,90,male,0,free,little,little,9000,1,education
